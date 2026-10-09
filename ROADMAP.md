@@ -9,11 +9,15 @@ For usability before a stable version, $HOME is binded and network is directly s
 
 ## IN PROGRESS
 
-* Remove images and subsystems by ID or name.
-* opt-in for $HOME bind and share network
-* make repo covering all deb, rpm, arch
+* opt-in for path bind, network (control over even ports), display, and others at subsystem startup so users can have different configuration at each start
 
-## NEXT
+## NEXT I
+
+* Remove images and subsystems by ID or name.
+* make repo covering all deb, rpm, arch
+* support for taking configuration for container startup from config files
+
+## NEXT II
 
 * Package Cubex for brew tap.
 * Support for loading custom policies and profiles for subsystems
