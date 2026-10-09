@@ -12,6 +12,7 @@ For usability before a stable version, $HOME is binded and network is directly s
 * opt-in for path bind, network (control over even ports), display, and others at subsystem startup so users can have different configuration at each start
 
 * chroot to pivot_root
+* cgroups and seccomp for more control
 
 ## NEXT I
 
