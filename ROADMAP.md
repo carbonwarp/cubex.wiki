@@ -1,0 +1,1 @@
+Cubex is developed as a proof-of-concept. Future development will use standard OCI-compliant dev-cycle in go.
